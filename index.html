@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JinYao BaZi · Official Support &amp; Classical Chinese Calendrics</title>
+  <style>
+    :root { --bg:#0d0e12; --card:#16171d; --gold:#d8b36a; --text:#f3eee3; --sub:#a69e8e; --border:rgba(216,179,106,.28); }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang TC","PingFang SC","Songti SC",sans-serif; background:var(--bg); color:var(--text); line-height:1.75; }
+    .wrap { max-width:780px; margin:0 auto; padding:24px 20px 64px; }
+    .topbar { display:flex; justify-content:flex-end; align-items:center; gap:6px; margin-bottom:14px; }
+    .lang-btn { cursor:pointer; background:var(--card); color:var(--sub); border:1px solid var(--border); border-radius:8px; padding:5px 11px; font-size:12.5px; font-weight:600; transition:all .15s; }
+    .lang-btn.active { background:rgba(216,179,106,.18); color:var(--gold); border-color:var(--gold); }
+    .hero { text-align:center; padding:30px 22px 32px; background:var(--card); border:1px solid var(--border); border-radius:20px; }
+    .hero img, .hero svg { width:92px; height:92px; border-radius:22px; border:1px solid var(--border); box-shadow:0 10px 28px rgba(0,0,0,.45); display:inline-block; background:#0d0e10; }
+    h1 { margin:14px 0 6px; font-size:28px; color:var(--gold); letter-spacing:1.5px; }
+    .tag { color:var(--sub); font-size:14.5px; margin:0; }
+    .card { margin-top:20px; padding:22px 24px; background:var(--card); border:1px solid var(--border); border-radius:16px; }
+    h2 { margin:0 0 10px; font-size:18px; color:var(--gold); }
+    p, li { color:var(--sub); font-size:14.5px; }
+    ul { padding-left:20px; margin:8px 0 0; }
+    .links { display:flex; gap:12px; flex-wrap:wrap; margin-top:18px; justify-content:center; }
+    .btn { display:inline-block; padding:10px 18px; border-radius:10px; border:1px solid var(--border); color:var(--gold); text-decoration:none; font-size:14px; background:rgba(216,179,106,.08); }
+    .btn:hover { background:rgba(216,179,106,.18); }
+    footer { text-align:center; margin-top:32px; color:#777063; font-size:12.5px; }
+    a { color:var(--gold); }
+    [data-lang] { display:none; }
+    html[data-active-lang="en"] [data-lang="en"] { display:block; }
+    html[data-active-lang="zh-Hant"] [data-lang="zh-Hant"] { display:block; }
+    html[data-active-lang="zh-Hans"] [data-lang="zh-Hans"] { display:block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar" role="group" aria-label="Language switcher">
+      <button class="lang-btn" data-set-lang="en" onclick="setSiteLang('en')">EN</button>
+      <button class="lang-btn" data-set-lang="zh-Hant" onclick="setSiteLang('zh-Hant')">繁體</button>
+      <button class="lang-btn" data-set-lang="zh-Hans" onclick="setSiteLang('zh-Hans')">简体</button>
+    </div>
+
+    <!-- ENGLISH -->
+    <div data-lang="en">
+      <div class="hero">
+        <svg viewBox="0 0 92 92" role="img" aria-label="JinYao BaZi Logo" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g1" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#f2d89b"/><stop offset="100%" stop-color="#c89a47"/></linearGradient></defs><rect width="92" height="92" fill="#0d0e10"/><circle cx="46" cy="46" r="34" fill="none" stroke="url(#g1)" stroke-width="1.5" opacity=".9"/><circle cx="46" cy="46" r="27" fill="none" stroke="url(#g1)" stroke-width="1" opacity=".65"/><circle cx="46" cy="46" r="18" fill="none" stroke="url(#g1)" stroke-width=".9" opacity=".45"/><line x1="46" y1="6" x2="46" y2="86" stroke="url(#g1)" stroke-width=".8" opacity=".4"/><line x1="6" y1="46" x2="86" y2="46" stroke="url(#g1)" stroke-width=".8" opacity=".4"/><circle cx="46" cy="30" r="8.5" fill="#0d0e10" stroke="url(#g1)" stroke-width="2"/><circle cx="46" cy="30" r="3.5" fill="none" stroke="url(#g1)" stroke-width="1.4"/><rect x="44" y="38.5" width="4" height="31" rx="2" fill="url(#g1)"/><path d="M48 61h8v3.2h-4.5v2.3H56v3H48z" fill="url(#g1)"/></svg>
+        <h1>JinYao BaZi</h1>
+        <p class="tag">Astronomical Four Pillars Calendrics &amp; Classical ZiPing Cultural Study (Native iOS)</p>
+        <div class="links">
+          <a class="btn" href="./privacy.html?lang=en">Privacy Policy</a>
+          <a class="btn" href="./terms.html?lang=en">Terms of Service (Auto-Renewal)</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Overview</h2>
+        <p><strong>JinYao BaZi</strong> is a native iOS reference and study utility dedicated to traditional Chinese Sexagenary (Gan-Zhi) calendrics, solar-term True Solar Time astronomy, and classical ZiPing BaZi scholarship. Designed for iPhone 11 through iPhone 18, iPhone Duo, and iPad, all chart calculations and personal archives run 100% locally on your device.</p>
+        <ul>
+          <li>Gregorian, Lunar (including leap months), and Reverse 4-Pillar lookup with historical DST &amp; True Solar Time map picker</li>
+          <li>Four Pillars &amp; Dynamic Six-Pillar overlay, 38 classical ShenSha star commentaries, and Five-Element balance radar</li>
+          <li>Pre-Heaven &amp; Post-Heaven Bagua circular diagrams with all 64 I Ching hexagrams, plus ZiPing Structures &amp; Blind-School readings</li>
+          <li>Smooth 100-year Luck Cycle tide curve, dual-chart Relationship Synastry curves, and Ten Classical Brief Methods</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Support &amp; Subscription Help</h2>
+        <p>For questions about using JinYao BaZi, managing App Store subscriptions, or restoring purchases across devices:</p>
+        <ul>
+          <li>Support Email: <a href="mailto:lee-touch@hotmail.com">lee-touch@hotmail.com</a></li>
+          <li>Manage Subscriptions: Open iPhone <strong>Settings → Apple Account → Subscriptions</strong> anytime.</li>
+          <li>Cultural Notice: All calendric deductions and classical commentaries are provided strictly for cultural heritage study and personal reflection.</li>
+        </ul>
+      </div>
+
+      <footer>© 2026 JinYao BaZi · All Rights Reserved</footer>
+    </div>
+
+    <!-- TRADITIONAL CHINESE -->
+    <div data-lang="zh-Hant">
+      <div class="hero">
+        <svg viewBox="0 0 92 92" role="img" aria-label="金鑰八字 Logo" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g2" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#f2d89b"/><stop offset="100%" stop-color="#c89a47"/></linearGradient></defs><rect width="92" height="92" fill="#0d0e10"/><circle cx="46" cy="46" r="34" fill="none" stroke="url(#g2)" stroke-width="1.5" opacity=".9"/><circle cx="46" cy="46" r="27" fill="none" stroke="url(#g2)" stroke-width="1" opacity=".65"/><circle cx="46" cy="46" r="18" fill="none" stroke="url(#g2)" stroke-width=".9" opacity=".45"/><line x1="46" y1="6" x2="46" y2="86" stroke="url(#g2)" stroke-width=".8" opacity=".4"/><line x1="6" y1="46" x2="86" y2="46" stroke="url(#g2)" stroke-width=".8" opacity=".4"/><circle cx="46" cy="30" r="8.5" fill="#0d0e10" stroke="url(#g2)" stroke-width="2"/><circle cx="46" cy="30" r="3.5" fill="none" stroke="url(#g2)" stroke-width="1.4"/><rect x="44" y="38.5" width="4" height="31" rx="2" fill="url(#g2)"/><path d="M48 61h8v3.2h-4.5v2.3H56v3H48z" fill="url(#g2)"/></svg>
+        <h1>金鑰八字</h1>
+        <p class="tag">中國傳統曆法天文演算與子平國學文化研習工具（iOS 原生版）</p>
+        <div class="links">
+          <a class="btn" href="./privacy.html?lang=zh-Hant">隱私權保護政策</a>
+          <a class="btn" href="./terms.html?lang=zh-Hant">使用者服務條款（含自動續期說明）</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>產品簡介</h2>
+        <p>「金鑰八字」是一款專注於中國傳統曆法換算、天文節氣真太陽時推算與經典子平國學文化研習的 iOS 原生應用，全面適配 iPhone 11 至 iPhone 18 系列、iPhone Duo 折疊螢幕與 iPad。全部排盤與命例存檔均於您的裝置本機獨立完成，絕不上傳個人生辰紀錄。</p>
+        <ul>
+          <li>公曆 / 農曆（含閏月）/ 四柱反推三模精準排盤，支援全球地圖選點真太陽時校正</li>
+          <li>原局四柱與動態六柱同參、38 星古典神煞釋義、五行能量雷達圖</li>
+          <li>先天八卦與後天八卦圓圖、六十四卦原典卦辭、子平格局與盲派象法研習</li>
+          <li>百年大運連續走勢曲線、雙人合婚對比雙曲線與十大古典命理簡論</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>技術支援與聯絡我們</h2>
+        <p>如您在使用「金鑰八字」、管理 App Store 會員訂閱或恢復購買過程中遇到任何問題，歡迎透過以下方式聯絡我們：</p>
+        <ul>
+          <li>技術支援信箱：<a href="mailto:lee-touch@hotmail.com">lee-touch@hotmail.com</a></li>
+          <li>訂閱取消與管理：請於 iPhone「設定 → Apple 帳號 → 訂閱」隨時查看、變更或取消</li>
+          <li>文化定位聲明：本軟體全部內容僅供中國傳統曆法與國學文化學習參考，請理性看待，切勿迷信。</li>
+        </ul>
+      </div>
+
+      <footer>© 2026 金鑰八字（JinYao BaZi）· 保留所有權利</footer>
+    </div>
+
+    <!-- SIMPLIFIED CHINESE -->
+    <div data-lang="zh-Hans">
+      <div class="hero">
+        <svg viewBox="0 0 92 92" role="img" aria-label="金钥八字 Logo" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g3" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#f2d89b"/><stop offset="100%" stop-color="#c89a47"/></linearGradient></defs><rect width="92" height="92" fill="#0d0e10"/><circle cx="46" cy="46" r="34" fill="none" stroke="url(#g3)" stroke-width="1.5" opacity=".9"/><circle cx="46" cy="46" r="27" fill="none" stroke="url(#g3)" stroke-width="1" opacity=".65"/><circle cx="46" cy="46" r="18" fill="none" stroke="url(#g3)" stroke-width=".9" opacity=".45"/><line x1="46" y1="6" x2="46" y2="86" stroke="url(#g3)" stroke-width=".8" opacity=".4"/><line x1="6" y1="46" x2="86" y2="46" stroke="url(#g3)" stroke-width=".8" opacity=".4"/><circle cx="46" cy="30" r="8.5" fill="#0d0e10" stroke="url(#g3)" stroke-width="2"/><circle cx="46" cy="30" r="3.5" fill="none" stroke="url(#g3)" stroke-width="1.4"/><rect x="44" y="38.5" width="4" height="31" rx="2" fill="url(#g3)"/><path d="M48 61h8v3.2h-4.5v2.3H56v3H48z" fill="url(#g3)"/></svg>
+        <h1>金钥八字</h1>
+        <p class="tag">中国传统历法天文演算与子平国学文化研习工具（iOS 原生版）</p>
+        <div class="links">
+          <a class="btn" href="./privacy.html?lang=zh-Hans">隐私保护政策</a>
+          <a class="btn" href="./terms.html?lang=zh-Hans">用户服务协议（含自动续期条款）</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>产品简介</h2>
+        <p>「金钥八字」是一款专注于中国传统历法换算、天文节气真太阳时推算与经典国学文化研习的 iOS 原生应用，全面适配 iPhone 11 至 iPhone 18 系列、iPhone Duo 折叠屏及 iPad。全部排盘与演算均在您的设备本地独立完成，不上传个人生辰记录。</p>
+        <ul>
+          <li>公历 / 农历（含闰月）/ 四柱反推三模精准排盘，支持全球地图选点真太阳时校正</li>
+          <li>原局四柱与动态六柱细盘、38 星古典神煞释义、五行能量雷达图</li>
+          <li>先天八卦与后天八卦圆图、六十四卦原典卦辞、子平格局与盲派象法研习</li>
+          <li>百年大运连续走势曲线、双人合婚对比曲线与十大古典命理简论</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>技术支持与联系我们</h2>
+        <p>如您在使用「金钥八字」、管理 App Store 会员订阅或恢复购买过程中遇到任何问题，请通过以下方式联系技术支持：</p>
+        <ul>
+          <li>技术支持邮箱：<a href="mailto:lee-touch@hotmail.com">lee-touch@hotmail.com</a></li>
+          <li>订阅取消与管理：请在 iPhone「设置 → Apple 账户 → 订阅」中随时查看或管理</li>
+          <li>文化定位声明：本软件全部内容仅供中国传统历法与国学文化学习参考，请理性看待，切勿迷信。</li>
+        </ul>
+      </div>
+
+      <footer>© 2026 金钥八字（JinYao BaZi）· 保留所有权利</footer>
+    </div>
+  </div>
+
+  <script>
+    function detectInitialLang() {
+      var params = new URLSearchParams(window.location.search);
+      var q = params.get("lang");
+      if (q === "en" || q === "zh-Hant" || q === "zh-Hans") return q;
+      var saved = null;
+      try { saved = localStorage.getItem("jinyao_docs_lang"); } catch (e) {}
+      if (saved === "en" || saved === "zh-Hant" || saved === "zh-Hans") return saved;
+      var nav = (navigator.language || "en").toLowerCase();
+      if (nav.indexOf("hant") !== -1 || nav.indexOf("zh-tw") !== -1 || nav.indexOf("zh-hk") !== -1 || nav.indexOf("zh-mo") !== -1) return "zh-Hant";
+      if (nav.indexOf("zh") === 0) return "zh-Hans";
+      return "en";
+    }
+    function setSiteLang(lang) {
+      document.documentElement.setAttribute("data-active-lang", lang);
+      document.documentElement.lang = lang;
+      try { localStorage.setItem("jinyao_docs_lang", lang); } catch (e) {}
+      var titles = {
+        "en": "JinYao BaZi · Official Support & Classical Chinese Calendrics",
+        "zh-Hant": "金鑰八字 · 官方技術支援與國學曆法研習",
+        "zh-Hans": "金钥八字 · 官方技术支持与国学历法研习"
+      };
+      document.title = titles[lang] || titles["en"];
+      var btns = document.querySelectorAll("[data-set-lang]");
+      for (var i = 0; i < btns.length; i++) {
+        btns[i].classList.toggle("active", btns[i].getAttribute("data-set-lang") === lang);
+      }
+    }
+    setSiteLang(detectInitialLang());
+  </script>
+</body>
+</html>
