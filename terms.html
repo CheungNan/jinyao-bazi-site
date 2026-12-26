@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Terms of Service · JinYao BaZi</title>
+  <title>Terms of Service &amp; Billing Policy · JinYao BaZi</title>
   <style>
     :root { --bg:#0d0e12; --card:#16171d; --gold:#d8b36a; --text:#f3eee3; --sub:#b5ad9e; --border:rgba(216,179,106,.28); }
     * { box-sizing:border-box; }
     body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang TC","PingFang SC",sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
-    .wrap { max-width:780px; margin:0 auto; padding:24px 20px 60px; }
+    .wrap { max-width:800px; margin:0 auto; padding:24px 20px 64px; }
     .topbar { display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:14px; }
     .back-link { color:var(--gold); text-decoration:none; font-size:13.5px; font-weight:600; }
     .lang-group { display:flex; gap:6px; }
@@ -19,7 +19,12 @@
     .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px 22px; margin-bottom:16px; }
     h2 { color:var(--gold); font-size:16.5px; margin:0 0 8px; }
     p, li { color:var(--sub); font-size:14.5px; margin:6px 0; }
-    ol { padding-left:20px; }
+    ol, ul { padding-left:20px; }
+    table { width:100%; border-collapse:collapse; margin:10px 0; font-size:13.5px; }
+    th, td { border:1px solid rgba(216,179,106,.22); padding:8px 10px; text-align:left; color:var(--sub); }
+    th { color:var(--gold); background:rgba(216,179,106,.08); }
+    code { color:#f2d89b; font-size:12.5px; word-break:break-all; }
+    .links-row { display:flex; flex-wrap:wrap; gap:12px; margin-top:8px; font-size:13.5px; }
     a { color:var(--gold); }
     [data-lang] { display:none; }
     html[data-active-lang="en"] [data-lang="en"] { display:block; }
@@ -40,97 +45,175 @@
 
     <!-- ENGLISH -->
     <div data-lang="en">
-      <h1>JinYao BaZi · Terms of Service (EULA &amp; Auto-Renewal)</h1>
-      <div class="meta">Last Updated: December 17, 2026</div>
+      <h1>JinYao BaZi · Terms of Service &amp; Billing Policy</h1>
+      <div class="meta">Last Updated: December 26, 2026 | Global App Store Edition</div>
 
       <div class="card">
-        <h2>1. Service Scope &amp; Cultural Positioning</h2>
-        <p><strong>JinYao BaZi</strong> is an educational and astronomical calendrics utility dedicated to traditional Chinese BaZi (Four Pillars) study, offering solar-term True Solar Time conversion, Bagua hexagrams, ZiPing Structure &amp; YongShen references, Relationship Synastry, and 100-year Luck Cycle charts. All interpretations are strictly for cultural study, personal reflection, and entertainment—never as medical, legal, financial, or major life-decision advice.</p>
+        <h2>1. Acceptance &amp; Apple Standard EULA</h2>
+        <p>By downloading, installing, or using <strong>JinYao BaZi</strong>, you agree to these Terms of Service, our <a href="./privacy.html?lang=en">Privacy Policy</a>, and our <a href="./disclaimer.html?lang=en">IP Notice &amp; Disclaimer</a>. These terms supplement <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple's Standard End User License Agreement (EULA)</a>. Where required, mandatory consumer protection laws and Apple platform rules take precedence.</p>
       </div>
 
       <div class="card">
-        <h2>2. Apple ID Account &amp; Deletion</h2>
-        <p>This app uses Apple's official <strong>Sign in with Apple</strong> exclusively—we do not collect phone numbers or external social passwords. You may sign out anytime in <strong>Mine → Settings</strong>, or permanently delete your local profile and Keychain credentials via <strong>Mine → Settings → Account &amp; Security → Delete Account</strong>.</p>
+        <h2>2. Service Scope &amp; Cultural Positioning</h2>
+        <p><strong>JinYao BaZi</strong> is a cultural study and astronomical calendrics utility covering True Solar Time, Four/Six/Seven-Pillar charting, ZiPing Structure &amp; YongShen, Blind-School readings, 4-School &amp; 6-System comparisons, 4-mode symmetric synastry, 100-year luck curves, HuangJi 60-Hexagram wheel, HeLuo 12-line timeline, Bagua &amp; Live Compass, Birth-Time Calibration, and Plain/Pro reading modes. All outputs are strictly for heritage learning and personal reflection — never medical, psychological, legal, financial, or major life-decision advice.</p>
       </div>
 
       <div class="card">
-        <h2>3. VIP Auto-Renewing Subscription Terms</h2>
+        <h2>3. Optional Apple ID Account, Use &amp; Deletion</h2>
+        <p>Core features and in-app purchases never require signing in. You may voluntarily use <strong>Sign in with Apple</strong> (no phone numbers or external passwords collected), sign out anytime in <strong>Mine → Settings</strong>, or permanently erase local Keychain credentials via <strong>Mine → Settings → Account &amp; Security → Delete Account</strong>. Unlawful use, misrepresentation, reverse engineering, scraping, or unauthorized commercial redistribution is strictly prohibited.</p>
+      </div>
+
+      <div class="card">
+        <h2>4. Membership Structure &amp; Billing (9 StoreKit 2 SKUs)</h2>
+        <p>JinYao BaZi offers a permanently free Standard tier alongside <strong>8 auto-renewing subscriptions</strong> and <strong>1 non-consumable one-time Lifetime purchase</strong>. Legacy <code>180d</code> and <code>diamond.365d</code> receipts remain smoothly honored. Final checkout pricing in your local currency is shown by the App Store before confirmation.</p>
+        <table>
+          <thead><tr><th>Tier</th><th>Type</th><th>Cycle / Term</th><th>Product ID</th></tr></thead>
+          <tbody>
+            <tr><td>Bronze VIP</td><td>Auto-Renewable</td><td>1 / 3 / 12 Months</td><td><code>com.tianshu.BaZiPaiPan.vip.bronze.30d</code> / <code>.90d</code> / <code>.365d</code></td></tr>
+            <tr><td>Platinum VIP</td><td>Auto-Renewable</td><td>1 / 3 / 12 Months</td><td><code>com.tianshu.BaZiPaiPan.vip.platinum.30d</code> / <code>.90d</code> / <code>.365d</code></td></tr>
+            <tr><td>Diamond VIP</td><td>Auto-Renewable</td><td>1 / 3 Months</td><td><code>com.tianshu.BaZiPaiPan.vip.diamond.30d</code> / <code>.90d</code></td></tr>
+            <tr><td>Diamond Lifetime</td><td>Non-Consumable</td><td>One-Time Permanent</td><td><code>com.tianshu.BaZiPaiPan.vip.diamond.lifetime</code></td></tr>
+          </tbody>
+        </table>
         <ol>
-          <li><strong>Tiers &amp; Cycles:</strong> JinYao BaZi offers three VIP membership tiers—<strong>Bronze VIP</strong>, <strong>Platinum VIP</strong>, and <strong>Diamond VIP</strong>—each available in <strong>90-day (Quarterly)</strong>, <strong>180-day (Semi-Annual)</strong>, and <strong>365-day (Annual)</strong> auto-renewing billing cycles (9 StoreKit 2 SKUs total). Final pricing in your local currency is shown by the App Store before purchase confirmation.</li>
-          <li><strong>Billing:</strong> Payment is charged to your Apple Account upon purchase confirmation.</li>
-          <li><strong>Auto-Renewal:</strong> Subscriptions automatically renew within 24 hours prior to the end of the current billing period at the selected plan price unless auto-renewal is turned off.</li>
-          <li><strong>Managing &amp; Cancelling:</strong> You may manage or cancel auto-renewal anytime under <strong>iOS Settings → Apple Account → Subscriptions</strong>. Cancelling at least 24 hours before the end of the current period prevents further billing while preserving remaining active access until expiration.</li>
-          <li><strong>Restore &amp; Refunds:</strong> Sign in with the same Apple ID and tap <strong>Restore</strong> in the Mine tab on any device to recover active entitlements. App Store payments and refunds are handled directly by Apple via <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>.</li>
+          <li><strong>Auto-Renewal:</strong> Charged to your Apple Account upon confirmation and automatically renewed within 24 hours prior to period end at the selected plan rate unless canceled at least 24 hours in advance under <strong>iOS Settings → Apple Account → Subscriptions</strong> or <strong>Mine → Manage Subscriptions</strong>.</li>
+          <li><strong>Diamond Lifetime &amp; Double-Billing Notice:</strong> Diamond Lifetime is a one-time non-consumable purchase with <strong>NO auto-renewal</strong>, permanently unlocking all current and future core local BaZi and classical hexagram features (any future optional cloud-compute or third-party API add-on, if introduced, will be clearly labeled and priced separately). Because Apple does NOT automatically cancel prior recurring subscriptions when purchasing Lifetime, please manually cancel any active recurring subscription in Manage Subscriptions to avoid duplicate charges.</li>
+          <li><strong>Restore &amp; Refunds:</strong> Sign in with the purchasing Apple Account and tap <strong>Restore Purchases</strong> on any device. Payments and refunds are handled directly by Apple via <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>.</li>
         </ol>
       </div>
 
       <div class="card">
-        <h2>4. Intellectual Property &amp; Contact</h2>
-        <p>All UI designs, black-gold brand assets, calendric calculation engines, and original commentary are protected intellectual property. Support email: <a href="mailto:lee-touch@hotmail.com">lee-touch@hotmail.com</a>. <a href="./index.html?lang=en">Return to Home</a></p>
+        <h2>5. Local Backups, Updates &amp; Liability Limits</h2>
+        <p>Saved charts, synastry records, and verification notes reside solely in your local device sandbox — with <strong>NO iCloud sync</strong>. Use <strong>Mine → Settings → Export JSON Backup</strong> to protect your archives against device loss or accidental deletion. To the fullest extent permitted by law, the developer is not liable for indirect losses arising from device failure, OS updates, force majeure, or decisions made using cultural reference content. We may update these terms as the app evolves; continued use constitutes acceptance.</p>
+      </div>
+
+      <div class="card" id="ip-disclaimer">
+        <h2>6. Intellectual Property &amp; Cultural Disclaimer</h2>
+        <p>The <strong>JinYao BaZi</strong> brand, Rice Paper &amp; Obsidian Gold UI, astronomical True Solar Time engine, Four/Six/Seven-Pillar engines, ZiPing Structure &amp; 4-layer cycle scoring models, Blind-School &amp; 4-School/6-System cross-analysis models, 4-mode symmetric synastry algorithm, original 10-stem &amp; 60-hexagram GPU shader programs, poster/PDF templates, and all original Plain/Pro text are the exclusive intellectual property of the developer. Historic classical treatises themselves reside in the public domain, while our curation, mathematical modeling, and modern commentary are protected original works.</p>
+        <p>All scores, curves, and hexagram readings are structured cyclical indicators (like climate trends) — never fatalistic verdicts or inevitable outcomes — and do not constitute medical, psychological, legal, or financial advice. For full IP details and permitted use, see <a href="./disclaimer.html?lang=en">IP Notice &amp; Disclaimer</a>.</p>
+        <p>Trademark Notice: Apple, iPhone, iPad, App Store, Face ID, Touch ID, iCloud, Siri, and Metal are trademarks or registered trademarks of Apple Inc., used solely to describe platform compatibility.</p>
+        <div class="links-row">
+          <a href="./privacy.html?lang=en">Privacy Policy</a>
+          <a href="./disclaimer.html?lang=en">Full IP &amp; Disclaimer</a>
+          <a href="mailto:lee-touch@hotmail.com">lee-touch@hotmail.com</a>
+          <a href="./index.html?lang=en">Support Home</a>
+        </div>
       </div>
     </div>
 
     <!-- TRADITIONAL CHINESE -->
     <div data-lang="zh-Hant">
-      <h1>金鑰八字 · 使用者服務條款（含自動續期說明）</h1>
-      <div class="meta">更新日期：2026 年 12 月 17 日</div>
+      <h1>金鑰八字 · 使用者服務條款與權益說明</h1>
+      <div class="meta">更新日期：2026 年 12 月 26 日 ｜ 適用全球 App Store 版本</div>
 
       <div class="card">
-        <h2>一、服務內容與文化定位說明</h2>
-        <p>「金鑰八字」是一款專注於中國傳統曆法天文換算與經典子平八字文化研習的工具軟體，提供四柱排盤、節氣真太陽時推算、八卦卦象、格局用神、合婚合盤及大運流年推演等功能。本軟體所有命理與運勢推演內容僅供傳統文化學習、自我反思與娛樂參考，不構成任何醫療、投資、法律或重大人生決策依據，請理性看待、切勿迷信。</p>
+        <h2>一、協議生效與 Apple 標準 EULA 補充說明</h2>
+        <p>下載、安裝或使用「<strong>金鑰八字</strong>」即表示您已閱讀並同意本《使用者服務條款》、《<a href="./privacy.html?lang=zh-Hant">隱私權保護政策</a>》及《<a href="./disclaimer.html?lang=zh-Hant">智慧財產權與免責聲明</a>》。本條款作為 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple 官方標準最終使用者授權合約（Standard EULA）</a> 之補充條款共同生效；如存在衝突，在法規允許範圍內以保護消費者合法權益及 Apple 平台規則為準。</p>
       </div>
 
       <div class="card">
-        <h2>二、Apple ID 帳號與註銷說明</h2>
-        <p>本軟體僅支援透過 Apple 官方「使用 Apple 登入（Sign in with Apple）」完成身分驗證，不收集手機號碼或第三方社群帳號密碼。您可隨時於「我的 → 設定」登出，或於「我的 → 設定 → 帳號安全」申請註銷／刪除帳號，本機保存的登入憑證與暱稱資料將立即徹底清除。</p>
+        <h2>二、服務性質與傳統文化研習定位</h2>
+        <p>「金鑰八字」是一款專注於中國傳統天文曆法換算與經典易學文化研習的工具軟體，涵蓋天文節氣真太陽時、四柱與六七柱同參、子平格局用神、盲派象法、四派六維跨體系印證、雙人四模式對稱合盤、百年三軌運程、皇極經世 60 卦星穹羅儀、河洛理數十二爻運、梅花八宅與實景羅盤、大事反推定盤校時，以及白話/專業雙閱讀模式。所有內容僅供傳統文化學習、自我反思與娛樂參考，不構成任何醫療、心理治療、法律、財務投資或重大人生決策依據。</p>
       </div>
 
       <div class="card">
-        <h2>三、VIP 自動續期訂閱服務條款（EULA）</h2>
+        <h2>三、可選 Apple ID 帳號規範、合理使用與註銷</h2>
+        <p>基礎排盤功能與會員內購均不強制登入帳號。您可自願透過 Apple 官方「<strong>使用 Apple 登入（Sign in with Apple）</strong>」完成身分驗證，不收集手機號碼或第三方社群密碼；亦可在「<strong>我的 → 設定</strong>」登出，或於「<strong>我的 → 設定 → 帳號安全 → 註銷帳號</strong>」徹底清除本機鑰匙圈憑證。嚴禁違法違規、虛假宣傳、逆向破解、惡意抓取或未經授權之商業再分發。</p>
+      </div>
+
+      <div class="card">
+        <h2>四、會員方案結構與結算規則（9 個 StoreKit 2 SKU）</h2>
+        <p>金鑰八字提供永久免費基礎版，以及 <strong>8 項自動續期訂閱</strong>與 <strong>1 項非消耗型一次性永久暢享</strong>。對於歷史版本的 <code>180d</code> 與 <code>diamond.365d</code> 舊交易，客戶端保持平滑相容識別。最終當地貨幣結算價格以購買確認時 App Store 顯示為準。</p>
+        <table>
+          <thead><tr><th>等級</th><th>商品類型</th><th>週期／效期</th><th>Product ID</th></tr></thead>
+          <tbody>
+            <tr><td>青銅會員</td><td>自動續期訂閱</td><td>1／3／12 個月</td><td><code>com.tianshu.BaZiPaiPan.vip.bronze.30d</code> / <code>.90d</code> / <code>.365d</code></td></tr>
+            <tr><td>白金會員</td><td>自動續期訂閱</td><td>1／3／12 個月</td><td><code>com.tianshu.BaZiPaiPan.vip.platinum.30d</code> / <code>.90d</code> / <code>.365d</code></td></tr>
+            <tr><td>鑽石會員</td><td>自動續期訂閱</td><td>1／3 個月</td><td><code>com.tianshu.BaZiPaiPan.vip.diamond.30d</code> / <code>.90d</code></td></tr>
+            <tr><td>鑽石永久暢享</td><td>非消耗型內購</td><td>一次性付費・永久有效</td><td><code>com.tianshu.BaZiPaiPan.vip.diamond.lifetime</code></td></tr>
+          </tbody>
+        </table>
         <ol>
-          <li><strong>訂閱等級與週期：</strong>金鑰八字提供<strong>青銅會員</strong>、<strong>白金會員</strong>、<strong>鑽石會員</strong>三級尊享服務，每級均設 <strong>90 天（季卡）</strong>、<strong>180 天（半年卡）</strong>、<strong>365 天（年卡）</strong>三檔自動續期訂閱方案（共 9 個 StoreKit 2 SKU），最終當地貨幣結算價格以購買確認時 App Store 顯示為準。</li>
-          <li><strong>扣款規則：</strong>確認購買後，費用將直接從您的 Apple 帳號扣除。</li>
-          <li><strong>自動續訂：</strong>訂閱將於目前訂閱週期結束前 24 小時內自動續訂並扣款，續訂價格與所選方案一致。</li>
-          <li><strong>取消與管理：</strong>您可隨時前往 iPhone「設定 → Apple 帳號 → 訂閱」管理或關閉自動續訂；若於週期結束前至少 24 小時關閉，則不再扣款，已生效權益將持續至當期結束。</li>
-          <li><strong>恢復購買與退款：</strong>更換裝置或重新安裝後，登入同一 Apple ID 並於「我的」點擊「恢復購買」即可恢復有效權益。App Store 款項由 Apple 統一結算，如需退款請透過 Apple 官方 <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a> 申請。</li>
+          <li><strong>自動續訂：</strong>確認購買後透過 Apple 帳號扣款，於當期結束前 24 小時內自動續訂；您可隨時前往「<strong>iOS 設定 → Apple 帳號 → 訂閱</strong>」或應用內「<strong>我的 → 管理訂閱</strong>」關閉自動續期，取消後當期剩餘權益可完整使用至到期日。</li>
+          <li><strong>鑽石永久暢享與防重複扣款提醒：</strong>鑽石永久暢享為一次性付費非消耗型內購，絕不自動續費，永久解鎖當前及後續版本全部本機八字與易數核心功能（未來若新增需持續消耗獨立雲端算力或即時 API 之加值服務將另行明示）。因 Apple 機制不會自動取消先前已開通的自動續期訂閱，請務必於「管理訂閱」手動關閉原訂閱以免重複扣款。</li>
+          <li><strong>恢復購買與退款：</strong>更換裝置後登入同一 Apple ID 並點擊「恢復購買」即可同步權益。App Store 款項與退款均由 Apple 統一處理，請透過 <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a> 提交申請。</li>
         </ol>
       </div>
 
       <div class="card">
-        <h2>四、智慧財產權與聯絡我們</h2>
-        <p>本軟體之介面設計、黑金視覺圖示、排盤演算引擎及原創釋義文本均受相關法律保護。聯絡信箱：<a href="mailto:lee-touch@hotmail.com">lee-touch@hotmail.com</a>。<a href="./index.html?lang=zh-Hant">返回首頁</a></p>
+        <h2>五、本機資料備份、條款更新與責任限制</h2>
+        <p>命例檔案、合盤紀錄與復盤筆記預設僅儲存於裝置本機沙盒中，<strong>不啟用 iCloud 同步</strong>。請善用「<strong>我的 → 設定 → 匯出 JSON 備份</strong>」妥善保管檔案。在適用法律允許之最大範圍內，開發者不對因裝置故障、系統升級、不可抗力或使用者依據文化參考內容自行決策所產生之間接損失承擔責任。條款修訂後繼續使用即視為接受更新內容。</p>
+      </div>
+
+      <div class="card" id="ip-disclaimer">
+        <h2>六、智慧財產權與文化研習免責聲明</h2>
+        <p>「金鑰八字」之品牌標識、宣紙硃砂與玄墨黑金介面、天文真太陽時引擎、四柱與六七柱引擎、子平格局與四層歲運量化模型、盲派象法與四派/六維共振模型、雙人四模式對稱合盤演算法、自研 GPU 著色器程式、海報/PDF 範本及全部原創文案均歸開發者獨立所有。《淵海子平》《三命通會》《子平真詮》《窮通寶鑑》《滴天髓》《皇極經世》《河洛理數》《周易》等古籍原典屬公共文化遺產，本應用對其之校勘、建模與現代詮釋享有獨立著作權。</p>
+        <p>所有評分與卦象推演均屬週期節律參考指標（類似氣候趨勢），絕非宿命判決或必然定論，亦不構成醫療、心理、法律或投資建議。詳見《<a href="./disclaimer.html?lang=zh-Hant">智慧財產權與免責聲明</a>》。</p>
+        <p>商標聲明：Apple、iPhone、iPad、App Store、Face ID、Touch ID、iCloud、Siri 及 Metal 均為 Apple Inc. 的註冊商標或商標，僅用於說明平台相容與執行環境。</p>
+        <div class="links-row">
+          <a href="./privacy.html?lang=zh-Hant">隱私權保護政策</a>
+          <a href="./disclaimer.html?lang=zh-Hant">完整知產與免責聲明</a>
+          <a href="mailto:lee-touch@hotmail.com">lee-touch@hotmail.com</a>
+          <a href="./index.html?lang=zh-Hant">返回首頁</a>
+        </div>
       </div>
     </div>
 
     <!-- SIMPLIFIED CHINESE -->
     <div data-lang="zh-Hans">
-      <h1>金钥八字 · 用户服务协议（含自动续期条款）</h1>
-      <div class="meta">更新日期：2026 年 12 月 17 日</div>
+      <h1>金钥八字 · 用户服务协议与权益说明</h1>
+      <div class="meta">更新日期：2026 年 12 月 26 日 ｜ 适用全球 App Store 版本</div>
 
       <div class="card">
-        <h2>一、服务内容与文化定位说明</h2>
-        <p>「金钥八字」是一款专注于中国传统历法天文换算与经典子平八字文化研习的工具软件，提供四柱排盘、节气真太阳时推算、八卦卦象、格局用神、合婚合盘及大运流年推演等功能。本软件所有命理与运势推演内容仅供传统文化学习、自我反思与娱乐参考，不构成任何医疗、投资、法律或重大人生决策依据，请理性看待、切勿迷信。</p>
+        <h2>一、协议生效与 Apple 标准 EULA 补充说明</h2>
+        <p>下载、安装或使用「<strong>金钥八字</strong>」即表示您已阅读并同意本《用户服务协议》、《<a href="./privacy.html?lang=zh-Hans">隐私保护政策</a>》及《<a href="./disclaimer.html?lang=zh-Hans">知识产权与免责声明</a>》。本协议作为 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple 官方标准最终用户许可协议（Standard EULA）</a> 的补充条款共同生效；如存在冲突，在法律法规允许范围内以保护消费者合法权益及 Apple 平台规则为准。</p>
       </div>
 
       <div class="card">
-        <h2>二、Apple ID 账号与注销说明</h2>
-        <p>本软件仅支持通过苹果官方「通过 Apple 登录（Sign in with Apple）」完成身份认证，不收集手机号或第三方社交账号密码。您可随时在「我的 → 设置」中退出登录，或在「我的 → 设置 → 账号安全」中申请账号注销，注销后本机保存的登录凭证与昵称资料将被立即彻底清除。</p>
+        <h2>二、服务性质与传统文化研习定位</h2>
+        <p>「金钥八字」是一款专注于中国传统天文历法换算与经典易学文化研习的工具软件，涵盖天文节气真太阳时、四柱与六七柱同参、子平格局用神、盲派象法、四派六维跨体系印证、双人四模式对称合盘、百年三轨运程、皇极经世 60 卦星穹罗仪、河洛理数十二爻运、梅花八宅与实景罗盘、大事反推定盘校时，以及白话/专业双阅读模式。所有内容仅供传统文化学习、自我反思与娱乐参考，不构成任何医疗、心理治疗、法律、财务投资或重大人生决策依据。</p>
       </div>
 
       <div class="card">
-        <h2>三、VIP 自动续期订阅服务条款（EULA）</h2>
+        <h2>三、可选 Apple ID 账号规范、合理使用与注销</h2>
+        <p>基础排盘功能与会员内购均不强制登录账号。您可自愿通过苹果官方「<strong>通过 Apple 登录（Sign in with Apple）</strong>」完成身份认证，不收集手机号或第三方社交账号密码；亦可在「<strong>我的 → 设置</strong>」退出登录，或在「<strong>我的 → 设置 → 账号安全 → 账号注销</strong>」彻底清除本机钥匙串凭证。严禁违法违规、虚假宣传、逆向破解、恶意抓取或未经授权的商业再分发。</p>
+      </div>
+
+      <div class="card">
+        <h2>四、会员方案结构与结算规则（9 个 StoreKit 2 SKU）</h2>
+        <p>金钥八字提供永久免费基础版，以及 <strong>8 项自动续期订阅</strong>与 <strong>1 项非消耗型一次性永久畅享</strong>。对于历史版本的 <code>180d</code> 与 <code>diamond.365d</code> 老交易，客户端保持平滑兼容识别。最终当地货币结算价格以购买确认时 App Store 显示为准。</p>
+        <table>
+          <thead><tr><th>等级</th><th>商品类型</th><th>周期／效期</th><th>Product ID</th></tr></thead>
+          <tbody>
+            <tr><td>青铜会员</td><td>自动续期订阅</td><td>1／3／12 个月</td><td><code>com.tianshu.BaZiPaiPan.vip.bronze.30d</code> / <code>.90d</code> / <code>.365d</code></td></tr>
+            <tr><td>白金会员</td><td>自动续期订阅</td><td>1／3／12 个月</td><td><code>com.tianshu.BaZiPaiPan.vip.platinum.30d</code> / <code>.90d</code> / <code>.365d</code></td></tr>
+            <tr><td>钻石会员</td><td>自动续期订阅</td><td>1／3 个月</td><td><code>com.tianshu.BaZiPaiPan.vip.diamond.30d</code> / <code>.90d</code></td></tr>
+            <tr><td>钻石永久畅享</td><td>非消耗型内购</td><td>一次性付费・永久有效</td><td><code>com.tianshu.BaZiPaiPan.vip.diamond.lifetime</code></td></tr>
+          </tbody>
+        </table>
         <ol>
-          <li><strong>订阅档位与周期：</strong>金钥八字提供<strong>青铜会员</strong>、<strong>白金会员</strong>、<strong>钻石会员</strong>三级尊享服务，每级均提供 <strong>90 天（季卡）</strong>、<strong>180 天（半年卡）</strong>、<strong>365 天（年卡）</strong>三档自动续期订阅方案（共 9 个 StoreKit 2 SKU），最终结算价格以购买确认时 App Store 展示金额为准。</li>
-          <li><strong>扣款规则：</strong>确认购买后，费用将直接从您的 Apple 账户扣除。</li>
-          <li><strong>自动续订：</strong>订阅将在当前订阅周期结束前 24 小时内自动续订并扣费，续订价格与所选套餐一致。</li>
-          <li><strong>取消与管理：</strong>您可随时前往 iPhone「设置 → Apple 账户 → 订阅」管理或取消自动续订；如在周期结束前至少 24 小时关闭自动续订，则不再扣费，已生效权益将持续至当前周期届满。</li>
-          <li><strong>恢复购买与退款：</strong>更换设备或重装后，登录同一 Apple ID 并在「我的」点击「恢复购买」即可恢复有效权益。因 App Store 支付由苹果统一结算，如需退款请通过苹果官方 <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a> 通道申请。</li>
+          <li><strong>自动续订：</strong>确认购买后通过 Apple 账户扣款，于当期结束前 24 小时内自动续订；您可随时前往「<strong>iOS 设置 → Apple 账户 → 订阅</strong>」或应用内「<strong>我的 → 管理订阅</strong>」关闭自动续期，取消后当期剩余权益仍可完整使用至到期日。</li>
+          <li><strong>钻石永久畅享与防重复扣款提醒：</strong>钻石永久畅享为一次性付费非消耗型内购，绝不自动续费，永久解锁当前及后续版本全部本地八字与易数核心功能（未来若新增需持续消耗独立云端算力或实时 API 的增值服务将另行明示）。因 Apple 机制不会自动取消此前已开通的自动续期订阅，请务必前往「管理订阅」手动关闭原订阅以免重复扣款。</li>
+          <li><strong>恢复购买与退款：</strong>更换设备后登录同一 Apple ID 并点击「恢复购买」即可同步权益。App Store 款项与退款均由 Apple 统一处理，请通过 <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a> 提交申请。</li>
         </ol>
       </div>
 
       <div class="card">
-        <h2>四、知识产权与联系我们</h2>
-        <p>本软件的界面设计、黑金视觉图标、排盘排版引擎及原创释义文本均受相关法律法规保护。联系邮箱：<a href="mailto:lee-touch@hotmail.com">lee-touch@hotmail.com</a>。<a href="./index.html?lang=zh-Hans">返回首页</a></p>
+        <h2>五、本地数据备份、条款更新与责任限制</h2>
+        <p>命例档案、合盘记录与复盘笔记默认仅存储于设备本地沙盒中，<strong>不启用 iCloud 同步</strong>。请善用「<strong>我的 → 设置 → 导出 JSON 备份</strong>」妥善保管档案。在适用法律允许的最大范围内，开发者不对因设备故障、系统升级、不可抗力或用户依据文化参考内容自行决策所产生的间接损失承担责任。条款修订后继续使用即视为接受更新内容。</p>
+      </div>
+
+      <div class="card" id="ip-disclaimer">
+        <h2>六、知识产权与文化研习免责声明</h2>
+        <p>「金钥八字」之品牌标识、宣纸朱砂与玄墨黑金界面、天文真太阳时引擎、四柱与六七柱引擎、子平格局与四层岁运量化模型、盲派象法与四派/六维共振模型、双人四模式对称合盘算法、自研 GPU 着色器程序、海报/PDF 模板及全部原创文案均归开发者独立所有。《渊海子平》《三命通会》《子平真诠》《穷通宝鉴》《滴天髓》《皇极经世》《河洛理数》《周易》等古籍原典属公共文化遗产，本应用对其之校勘、建模与现代阐释享有独立著作权。</p>
+        <p>所有评分与卦象推演均属周期节律参考指标（类似气候趋势），绝非宿命判决或必然定论，亦不构成医疗、心理、法律或投资建议。详见《<a href="./disclaimer.html?lang=zh-Hans">知识产权与免责声明</a>》。</p>
+        <p>商标声明：Apple、iPhone、iPad、App Store、Face ID、Touch ID、iCloud、Siri 及 Metal 均为 Apple Inc. 的注册商标或商标，仅用于说明平台兼容与运行环境。</p>
+        <div class="links-row">
+          <a href="./privacy.html?lang=zh-Hans">隐私保护政策</a>
+          <a href="./disclaimer.html?lang=zh-Hans">完整知产与免责声明</a>
+          <a href="mailto:lee-touch@hotmail.com">lee-touch@hotmail.com</a>
+          <a href="./index.html?lang=zh-Hans">返回首页</a>
+        </div>
       </div>
     </div>
   </div>
@@ -153,9 +236,9 @@
       document.documentElement.lang = lang;
       try { localStorage.setItem("jinyao_docs_lang", lang); } catch (e) {}
       var titles = {
-        "en": "Terms of Service · JinYao BaZi",
-        "zh-Hant": "使用者服務條款 · 金鑰八字",
-        "zh-Hans": "用户服务协议 · 金钥八字"
+        "en": "Terms of Service & Billing Policy · JinYao BaZi",
+        "zh-Hant": "使用者服務條款與權益說明 · 金鑰八字",
+        "zh-Hans": "用户服务协议与权益说明 · 金钥八字"
       };
       var backs = {
         "en": "← Support Home",
